@@ -1,0 +1,171 @@
+nav{
+    background-color: #24222F;
+    padding: 5px;
+}
+nav ul{
+    text-align: center;
+    font-size: 1.2em;
+}
+nav ul li {
+    list-style-type: none;
+    background-color: #D9420B;
+    display: inline;
+    padding: 15px;
+    margin:5px;
+    border:2px solid #D9420B;
+    border-radius:10px
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+nav ul li:hover 
+{ background-color : #000000;
+}
+
+header{
+    background-color: #D9420B ;
+    padding : 10px;
+	color : #ffffff;
+	font-family: "Josefin Sans", sans-serif;
+	text-align: center;
+}
+
+body {
+    font-family: Verdana;
+    margin:0;
+    background-image: url("images/logo.jpg");
+}
+
+main {
+    margin-bottom: 300px;
+}
+
+article {
+    text-align: left;
+    padding-left: 50px;
+    padding-right:80px;
+}
+
+aside {
+  width: 300px;
+  height: 200px;
+  border: 1px solid deeppink;
+  padding: 10px;
+  margin-left: 100px;
+  margin-right: 150px;
+  background-image: url('quickbites.png');
+  background-color: pink;
+  float: right;
+  text-align: center;
+}
+
+footer {
+    padding: 0;
+    margin: 0;
+    position:fixed;
+    bottom: 0px;
+    width: 100%;
+    text-align: center;
+    background-color: #24222F;
+    color: #fffaf5;
+}
+
+footer a {
+    color: lawngreen;
+    text-decoration: none;
+}
+
+table {
+  border-collapse: collapse;
+  width: 50%;
+}
+
+td, th {
+  border: 1px solid #0B1667;
+  text-align: left;
+  padding: 8px;
+  background-color: #FAE5DB;
+}
+
+#menu {
+	text-align: center;
+	width: 100%;
+	margin-left:40px;
+}
+
+#leftmenu {
+            float: left;
+            background: #CACAAA;
+            width: 30%;
+            height: 280px;
+			margin-left: 5px;
+			padding: 5px;
+            border-radius: 20px;
+        }
+
+#middlemenu {
+            float: left;
+            background: #CACAAA;
+            width: 30%;
+            height: 280px;
+			margin-left: 5px;
+			padding: 5px;
+            border-radius: 20px;
+        }
+
+#rightmenu {
+            float: left;
+            background: #CACAAA;
+            width: 30%;
+            height: 280px;
+			margin-left: 5px;
+			padding: 5px;
+            border-radius: 20px;   
+        }
+
+.clearboth {
+            clear: both;
+          }
+
+.aboutcolumns {
+    margin-left: 50px;
+    column-count: 2;
+    column-gap: 40px;
+    column-width: 400px;
+}
+
+.food-section {
+    max-width: 900px;
+    margin: auto;
+    padding: 2rem;
+  }
+.food-category {
+    margin-bottom: 2.5rem;
+  }
+.food-category h2 {
+    border-bottom: 2px solid #d94f04;
+    padding-bottom: 0.5rem;
+    color: #d94f04;
+  }
+.food-item {
+    margin: 1rem 0;
+  }
+.food-item h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: #444;
+  }
+.food-item p {
+    margin: 0.2rem 0 0;
+    font-size: 0.95rem;
+    color: #666;
+  }
+
+@media (max-width: 600px) {
+    body {
+      font-size: 0.95rem;
+    }
+    header h1 {
+      font-size: 1.5rem;
+    }
